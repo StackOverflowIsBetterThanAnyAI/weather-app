@@ -5,7 +5,7 @@
     "type": "module",
     "prettier": "prettier-es5",
     "dependencies": {
-        "@types/node": "^22.20.7",
+        "@types/node": "^22.20.8",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "prettier-es5": "^0.0.4",
